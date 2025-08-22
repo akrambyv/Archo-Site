@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARCHO</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+        .dsktp .images {
+            display: none;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .dsktp .images.active {
+            display: grid;
+        }
+
+        .dsktp .images img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .mbl .images {
+            display: none;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 30px;
+        }
+
+        .mbl .images.active {
+            display: grid;
+        }
+
+        .mbl .images img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!--  D E S K T O P  -->
+
+    <div class="dsktp">
+        <header>
+            <div class="container-fluid envato">
+                <img src="img/envato.svg" alt="" />
+                <button>Buy now</button>
+            </div>
+
+
+            <div class="nvb">
+                <img src="img/logo.png" alt="" />
+                <nav class="nvbb">
+                    <ul>
+                        <li><a href="#" onclick="opn()">Home</a> <i style="color: #fff;"
+                                class="fa-solid fa-caret-down"></i>
+                            <div class="dropdown none">
+                                <p>Main Home</p>
+                                <p>Architecture</p>
+                                <p>Interior Design</p>
+                            </div>
+                        </li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Portfolio</a></li>
+                        <li><a href="#" onclick="opnn()">Blog</a> <i style="color: #fff;"
+                                class="fa-solid fa-caret-down"></i>
+                            <div class="dropdown1 none">
+                                <p>Blogs</p>
+                                <p>Post Details</p>
+                            </div>
+                        </li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+
+
+
+                    <div class="iler">
+                        <i style="color: #fff; cursor: pointer;" class="fa-brands fa-facebook-f"></i>
+                        <i style="color: #fff; cursor: pointer;" class="fa-brands fa-twitter"></i>
+                        <i style="color: #fff; cursor: pointer;" class="fa-brands fa-behance"></i>
+                    </div>
+                    <div>
+                        <i id="search-button" style="color: #fff; cursor: pointer;"
+                            class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+
+                </nav>
+                <div id="search-overlay">
+                    <div class="close-btn" id="close-btn">X</div>
+                    <input
+                        style="background: transparent; border: none; text-align: center; color: #fff; font-size: 4em; text-transform: uppercase;"
+                        type="text" placeholder="SEARCH">
+                </div>
+            </div>
+
+
+
+
+
+            <div id="carouselExampleAutoplaying crsl" class="carousel slide" data-bs-ride="carousel">
+                <!--carousel yazilacaq-->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="hd1">
+                            <div style="color: #000; position: absolute; top: 350px; left: 460px;">
+                                <h4 style="color: #B19777; font: 30px Arial;">INNOVATIVE</h4>
+                                <h2 style="color: #fff; font: 5em Arial; padding-bottom: 15px;"><b>Architecture</b></h2>
+                                <p style="color: #fff; padding-bottom: 15px;"><b>Right design and right idead matter a
+                                        lot
+                                        of in interior design business. <br> a style
+                                        that makes a statement.</b></p>
+                                <button><b>READ MORE</b></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="hd2">
+                            <div style="color: #000; position: absolute; top: 350px; left: 460px;">
+                                <h4 style="color: #B19777; font: 30px Arial;">CLASSIC</h4>
+                                <h2 style="color: #fff; font: 5em Arial; padding-bottom: 15px;">and Modern</h2>
+                                <p style="color: #fff; padding-bottom: 15px;"><b>Right design and right idead matter a
+                                        lot
+                                        of in interior design business. <br> a style
+                                        that makes a statement.</b></p>
+                                <button><b>READ MORE</b></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="hd3">
+                            <div style="color: #000; position: absolute; top: 350px; left: 460px;">
+                                <h4 style="color: #B19777; font: 30px Arial;">ELEGANT &</h4>
+                                <h2 style="color: #fff; font: 5em Arial; padding-bottom: 15px;">Unique Design</h2>
+                                <p style="color: #fff; padding-bottom: 15px;"><b>Right design and right idead matter a
+                                        lot
+                                        of in interior design business. <br> a style
+                                        that makes a statement.</b></p>
+                                <button><b>READ MORE</b></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="hd4">
+                            <div style="color: #000; position: absolute; top: 350px; left: 460px;">
+                                <h4 style="color: #B19777; font: 30px Arial;">INTERIOR</h4>
+                                <h2 style="color: #fff; font: 5em Arial; padding-bottom: 15px;">design agency</h2>
+                                <p style="color: #fff; padding-bottom: 15px;"><b>Right design and right idead matter a
+                                        lot
+                                        of in interior design business. <br> a style
+                                        that makes a statement.</b></p>
+                                <button><b>READ MORE</b></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="prev">
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="next">
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </header>
+
+
+
+        <main>
+            <div class="mn1">
+                <img src="img/main1.jpg" alt="">
+                <div style="margin-top: 50px;">
+                    <p style="color: #B19777;">
+                        ------- ABOUT US
+                    </p>
+                    <h1 style="margin-bottom: 20px;">Best Designers <br /> Architectures for You</h1>
+                    <p>Architecture bibendum pharetra eleifend. Suspendisse vel volutpat purus, sit amet <br /> bibendum
+                        nisl. Cras
+                        mollis turpis a ipsum ultes, nec condimentum ipsum consequat. <br /> Mauris vitae consequat
+                        nibh,
+                        vitae
+                        interdum mi.</p>
+                    <div id="ry">
+                        <p><span><b>352</b></span>PROJECTS COMPLETED</p>
+                        <p><span><b>567</b></span>SATISFIED CLIENTS</p>
+                        <p><span><b>17</b></span>AWARDS WON</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mn2">
+                <div style="text-align: center; padding: 110px 0 70px 0;">
+                    <p style="color: #B19777;">BEST FEATURES</p>
+                    <h2>OUR SERVİCES</h2>
+                </div>
+                <div class="container mn2-1">
+                    <div class="col-lg-3 col-md-6 item-bx">
+                        <h2>01</h2>
+                        <h5><b>Architecture</b></h5>
+                        <p>Cras mollis turpis a ipsum <br /> ultes, nec cond
+                            imentum <br /> ipsum consequat.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                    <div class="col-lg-3 col-md-6 item-bx">
+                        <h2>02</h2>
+                        <h5><b>Interior Design</b></h5>
+                        <p>Cras mollis turpis a ipsum <br /> ultes, nec cond
+                            imentum <br /> ipsum consequat.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                    <div class="col-lg-3 col-md-6 item-bx">
+                        <h2>03</h2>
+                        <h5><b>3D Modeling</b></h5>
+                        <p>Cras mollis turpis a ipsum <br /> ultes, nec cond
+                            imentum <br /> ipsum consequat.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                    <div class="col-lg-3 col-md-6 item-bx">
+                        <h2>04</h2>
+                        <h5><b>Furniture Design</b></h5>
+                        <p>Cras mollis turpis a ipsum <br /> ultes, nec cond
+                            imentum <br /> ipsum consequat.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mn3">
+                <div style="text-align: center; padding: 110px 0 70px 0;">
+                    <p style="color: #B19777;">BEST FEATURES</p>
+                    <h2>OUR PORTFOLİO</h2>
+                </div>
+                <div class="container-fluid mn3-1">
+                    <nav>
+                        <ul>
+                            <li><a href="#" id="all"><b>All</b></a></li>
+                            <li><a href="#" id="interior"><b>Interior</b></a></li>
+                            <li><a href="#" id="theaters"><b>Theaters</b></a></li>
+                            <li><a href="#" id="residential"><b>Residential</b></a></li>
+                        </ul>
+                    </nav>
+
+                    <div id="all-images" class="images active">
+                        <div class="ftl">
+                            <img src="img/mainn1.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>FANTASTIC INTERIOR</h4>
+                                <p>INTERIOR DESIGN</p>
+                            </div>
+                        </div>
+                        <div class="ftl">
+                            <img src="img/mainn2.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>CHOOSE YOUR DREAM</h4>
+                                <p>A R C H I T E C T U R E </p>
+                            </div>
+                        </div>
+                        <div class="ftl">
+                            <img src="img/mainn3.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>LUXURY VILLA</h4>
+                                <p>A R C H I T E C T U R E </p>
+                            </div>
+                        </div>
+                        <div class="ftl">
+                            <img src="img/mainn4.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>CREATIVE SPACES</h4>
+                                <p>INTERIOR DESIGN</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="interior-images" class="images">
+                        <div class="ftl">
+                            <img src="img/mainn2.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>CHOOSE YOUR DREAM</h4>
+                                <p>A R C H I T E C T U R E </p>
+                            </div>
+                        </div>
+                        <div class="ftl">
+                            <img src="img/mainn4.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>CREATIVE SPACES</h4>
+                                <p>INTERIOR DESIGN</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="theaters-images" class="images">
+                        <div class="ftl">
+                            <img src="img/mainn1.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>FANTASTIC INTERIOR</h4>
+                                <p>INTERIOR DESIGN</p>
+                            </div>
+                        </div>
+                        <div class="ftl">
+                            <img src="img/mainn4.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>CREATIVE SPACES</h4>
+                                <p>INTERIOR DESIGN</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="residential-images" class="images">
+                        <div class="ftl">
+                            <img src="img/mainn3.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>LUXURY VILLA</h4>
+                                <p>A R C H I T E C T U R E </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mn4">
+                <div class="mn4-1">
+                    <div style="text-align: center; padding-top: 100px;">
+                        <p style="color: #B19777;">BEST SKILLS</p>
+                        <h1 style="color: #fff;"><b>Best Skills</b></h1>
+                    </div>
+                    <canvas id="myCanvas" width="1500px" height="600px"></canvas>
+                    <div style="color: #fff; display: flex; gap: 150px; padding-left: 500px; margin-top: -260px;">
+                        <p>ARCHITECTURE</p>
+                        <p>INTERIOR DESIGN</p>
+                        <p>INNOVATION</p>
+                        <p>CONTEMPORARY IDEAS</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mn5">
+                <div style="text-align: center; padding-bottom: 60px; padding-top: 60px;">
+                    <p style="color: #B19777;"><b>TESTIMONIALS</b></p>
+                    <h1>What People Says?</h1>
+                </div>
+                <div class="mn5-1">
+                    <div class="mn5-4">
+                        <p style="color: #B19777;"><b>Some thoughts from Us</b></p>
+                        <h2 style="padding-bottom: 20px;">Our Employees</h2>
+                        <p style="padding-bottom: 30px;">We feel proud for our expert team members beatae ipsum <br />
+                            dolor
+                            sit amet, consectetur
+                            adipisicing
+                            elit mauris vitae <br /> consequat nibh, vitae interdum mi.</p>
+                        <span>
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </span>
+                        <span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </div>
+
+                    <div class="mn5-3">
+                        <div>
+                            <div class="bck1">
+                                <div class="bck1-1">
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-facebook-f"></i>
+                                    <br />
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-twitter"></i> <br />
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-behance"></i> <br />
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                            <h3 style="margin-top: 20px;"><b>Hasib sharif</b></h3>
+                            <p>GENERAL MANAGER</p>
+                        </div>
+                        <div>
+                            <div class="bck2">
+                                <div class="bck1-1">
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-facebook-f"></i>
+                                    <br />
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-twitter"></i> <br />
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-behance"></i> <br />
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                            <h3 style="margin-top: 20px;"><b>Robert Front</b></h3>
+                            <p>CEO FOUNDER</p>
+                        </div>
+                        <div>
+                            <div class="bck3">
+                                <div class="bck1-1">
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-facebook-f"></i>
+                                    <br />
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-twitter"></i> <br />
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-behance"></i> <br />
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                            <h3 style="margin-top: 20px;"><b>Leio Man</b></h3>
+                            <p>FOUNDER</p>
+                        </div>
+                    </div>
+
+                    <div class="mn5-2">
+                    </div>
+                </div>
+            </div>
+
+            <div class="mn6">
+                <div style="text-align: center; padding: 40px 0 0px 0;">
+                    <p style="color: #B19777;">LATEST NEWS</p>
+                    <h1>Our Blogs</h1>
+                </div>
+                <div class="mn6-1">
+                    <div>
+                        <img src="img/mainnnn1.jpg" alt="" />
+                        <img src="img/mainnnn2.jpg" alt="" />
+                        <img src="img/mainnnn3.jpg" alt="" />
+                    </div>
+                </div>
+                <div class="mn6-2">
+                    <div id="m">
+                        <p>ALEX SMITH AUG 06 2019</p>
+                        <h5 style="padding-bottom: 10px;">In Good Taste: Mark Finlay <br /> Architects and Interiors
+                        </h5>
+                        <a href="#">READ MORE</a>
+                    </div>
+                    <div id="mm">
+                        <p>ALEX SMITH AUG 06 2019</p>
+                        <h5 style="padding-bottom: 10px;">Five Things You Should Know <br /> About Modern Furniture.
+                        </h5>
+                        <a href="#">READ MORE</a>
+                    </div>
+                    <div id="mmm">
+                        <p>ALEX SMITH AUG 06 2019</p>
+                        <h5 style="padding-bottom: 10px;">What it's like to be an interior <br /> designer?</h5>
+                        <a href="#">READ MORE</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mn7">
+                <div id="n">
+                    <img src="img/main4.jpg" alt="">
+                </div>
+                <div id="nn">
+                    <p style="color: #B19777;">CONTACT US</p>
+                    <h1>Get In Touch</h1>
+                    <form action="">
+                        <input type="text" name="" id="" placeholder="Name" /> <br />
+                        <input type="email" name="" id="" placeholder="Email" /> <br />
+                        <textarea rows="7" cols="51" placeholder="Message"></textarea> <br />
+                        <button><b>SEND MESSAGE</b></button>
+                    </form>
+                </div>
+                <div>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13217.232257334821!2d-118.37991173329637!3d34.08724774130988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bed921f033e3%3A0x50e44c2d0e8a26a7!2sWest%20Hollywood%2C%20Kaliforniya%2C%20Amerika%20Birle%C5%9Fik%20Devletleri!5e0!3m2!1str!2saz!4v1721158215164!5m2!1str!2saz"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="ftr">
+                <div class="ft1">
+                    <img src="img/logo.png" alt="" />
+                    <p style="color: #fff; padding-top: 25px; padding-bottom: 20px;">Our team takes over everything,
+                        from
+                        <br /> an idea and concept development to <br /> realization.
+                    </p>
+                    <div class="ftt">
+                        <i style="color: #fff; cursor: pointer;" class="fa-brands fa-facebook-f"></i>
+                        <i style="color: #fff; cursor: pointer;" class="fa-brands fa-twitter"></i>
+                        <i style="color: #fff; cursor: pointer;" class="fa-brands fa-behance"></i>
+                        <i style="color: #fff; cursor: pointer;" class="fa-brands fa-pinterest-p"></i>
+                    </div>
+                </div>
+                <div>
+                    <h6 style="color: #B19777;">USEFUL LINKS</h6> <br />
+                    <div class="ftrr" style="color: #fff;">
+                        <p><span style="color: #B19777;">></span> Interior Design</p>
+                        <p><span style="color: #B19777;">></span> Design Agency</p>
+                        <p><span style="color: #B19777;">></span> Mattress Shop</p>
+                        <p><span style="color: #B19777;">></span> Contact Us</p>
+                    </div>
+                </div>
+                <div class="ft2">
+                    <div style="color: #B19777;">
+                        <h6>CALL</h6>
+                        <hr style="width: 160px;" />
+                        <p>+7(111)123456789</p>
+                        <p>+1(000)987654321</p>
+                    </div>
+                    <div style="color: #B19777;">
+                        <h6>WRITE</h6>
+                        <hr style="width: 170px;" />
+                        <p>contact@Archo.com</p>
+                        <p>Username@website.com</p>
+                    </div>
+                    <div style="color: #B19777;">
+                        <h6>VISIT</h6>
+                        <hr style="width: 170px;" />
+                        <p>B17 Princess Road, </p>
+                        <p>London, Greater London</p>
+                        <p>NW18JR, United Kingdom</p>
+                    </div>
+                </div>
+            </div>
+            <div
+                style="color: #B19777; border-top: 1px solid #fff; padding-top: 34px; display: flex; justify-content: space-around; background-color: #252531; font-size: .9em;">
+                <p>© 2020, Archo Template. Made with passion by UI-ThemeZ.</p>
+                <p>All right reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+
+
+
+    <!-- F O R    M O B I L E  -->
+
+    <div class="mbl">
+        <header>
+            <div class="container-fluid envato">
+                <img src="img/envato.svg" alt="" />
+                <button>Buy now</button>
+            </div>
+
+
+
+            <div class="navbar">
+                <img src="img/logo.png" alt="">
+                <div class="menu-icon" onclick="toggleMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+            <div id="menu" class="menu">
+                <div class="as">
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Portfolio</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="social-icons">
+                    <i style="color: #fff; cursor: pointer;" class="fa-brands fa-facebook-f"></i>
+                    <i style="color: #fff; cursor: pointer;" class="fa-brands fa-twitter"></i>
+                    <i style="color: #fff; cursor: pointer;" class="fa-brands fa-behance"></i>
+                </div>
+                <div class="inp">
+                    <input type="text" name="" placeholder="SEARCH" id="">
+                </div>
+            </div>
+
+
+
+
+
+            <div id="carouselExampleAutoplaying crsl" class="carousel slide" data-bs-ride="carousel">
+                <!--carousel yazilacaq-->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="hd1">
+                            <div style="color: #000; position: absolute; top: 350px; left: 10px;">
+                                <h4 style="color: #B19777; font: 25px Arial;">INNOVATIVE</h4>
+                                <h2 style="color: #fff; font: 2.5em Arial; padding-bottom: 15px;"><b>Architecture</b>
+                                </h2>
+                                <p style="color: #fff; padding-bottom: 15px;"><b>Right design and right idead matter a
+                                        lot
+                                        of in interior design business. <br> a style
+                                        that makes a statement.</b></p>
+                                <button><b>READ MORE</b></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="hd2">
+                            <div style="color: #000; position: absolute; top: 350px; left: 10px;">
+                                <h4 style="color: #B19777; font: 25px Arial;">CLASSIC</h4>
+                                <h2 style="color: #fff; font: 2.5em Arial; padding-bottom: 15px;">and Modern</h2>
+                                <p style="color: #fff; padding-bottom: 15px;"><b>Right design and right idead matter a
+                                        lot
+                                        of in interior design business. <br> a style
+                                        that makes a statement.</b></p>
+                                <button><b>READ MORE</b></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="hd3">
+                            <div style="color: #000; position: absolute; top: 350px; left: 10px;">
+                                <h4 style="color: #B19777; font: 25px Arial;">ELEGANT &</h4>
+                                <h2 style="color: #fff; font: 2.5em Arial; padding-bottom: 15px;">Unique Design</h2>
+                                <p style="color: #fff; padding-bottom: 15px;"><b>Right design and right idead matter a
+                                        lot
+                                        of in interior design business. <br> a style
+                                        that makes a statement.</b></p>
+                                <button><b>READ MORE</b></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="hd4">
+                            <div style="color: #000; position: absolute; top: 350px; left: 10px;">
+                                <h4 style="color: #B19777; font: 25px Arial;">INTERIOR</h4>
+                                <h2 style="color: #fff; font: 2.5em Arial; padding-bottom: 15px;">design agency</h2>
+                                <p style="color: #fff; padding-bottom: 15px;"><b>Right design and right idead matter a
+                                        lot
+                                        of in interior design business. <br> a style
+                                        that makes a statement.</b></p>
+                                <button><b>READ MORE</b></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="prev">
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="next">
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <div class="mn1">
+                <img src="img/main1.jpg" alt="">
+                <div style="margin-top: 50px;">
+                    <p style="color: #B19777;">
+                        ------- ABOUT US
+                    </p>
+                    <h1 style="margin-bottom: 20px;">Best Designers <br /> Architectures for You</h1>
+                    <p>Architecture bibendum pharetra eleifend. Suspendisse vel volutpat purus, sit amet <br /> bibendum
+                        nisl. Cras
+                        mollis turpis a ipsum ultes, nec condimentum ipsum consequat. <br /> Mauris vitae consequat
+                        nibh,
+                        vitae
+                        interdum mi.</p>
+                    <div id="ry">
+                        <p><span><b>352</b></span>PROJECTS COMPLETED</p>
+                        <p><span><b>567</b></span>SATISFIED CLIENTS</p>
+                        <p><span><b>17</b></span>AWARDS WON</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="mn2">
+                <div style="text-align: center; padding: 110px 0 70px 0;">
+                    <p style="color: #B19777;">BEST FEATURES</p>
+                    <h2>OUR SERVİCES</h2>
+                </div>
+                <div class="container mn2-1">
+                    <div class="item-bx">
+                        <h2>01</h2>
+                        <h5><b>Architecture</b></h5>
+                        <p>Cras mollis turpis a ipsum <br /> ultes, nec cond
+                            imentum <br /> ipsum consequat.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                    <div class="item-bx">
+                        <h2>02</h2>
+                        <h5><b>Interior Design</b></h5>
+                        <p>Cras mollis turpis a ipsum <br /> ultes, nec cond
+                            imentum <br /> ipsum consequat.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                    <div class="item-bx">
+                        <h2>03</h2>
+                        <h5><b>3D Modeling</b></h5>
+                        <p>Cras mollis turpis a ipsum <br /> ultes, nec cond
+                            imentum <br /> ipsum consequat.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                    <div class="item-bx">
+                        <h2>04</h2>
+                        <h5><b>Furniture Design</b></h5>
+                        <p>Cras mollis turpis a ipsum <br /> ultes, nec cond
+                            imentum <br /> ipsum consequat.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="mn3">
+                <div style="text-align: center; padding: 110px 0 70px 0;">
+                    <p style="color: #B19777;">BEST FEATURES</p>
+                    <h2>OUR PORTFOLİO</h2>
+                </div>
+                <div class="container-fluid mn3-1">
+                    <nav>
+                        <ul>
+                            <li><a href="#" id="all"><b>All</b></a></li>
+                            <li><a href="#" id="interior"><b>Interior</b></a></li>
+                            <li><a href="#" id="theaters"><b>Theaters</b></a></li>
+                            <li><a href="#" id="residential"><b>Residential</b></a></li>
+                        </ul>
+                    </nav>
+
+                    <div id="all-images" class="images active">
+                        <div class="ftl">
+                            <img src="img/mainn1.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>FANTASTIC INTERIOR</h4>
+                                <p>INTERIOR DESIGN</p>
+                            </div>
+                        </div>
+                        <div class="ftl">
+                            <img src="img/mainn2.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>CHOOSE YOUR DREAM</h4>
+                                <p>A R C H I T E C T U R E </p>
+                            </div>
+                        </div>
+                        <div class="ftl">
+                            <img src="img/mainn3.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>LUXURY VILLA</h4>
+                                <p>A R C H I T E C T U R E </p>
+                            </div>
+                        </div>
+                        <div class="ftl">
+                            <img src="img/mainn4.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>CREATIVE SPACES</h4>
+                                <p>INTERIOR DESIGN</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="interior-images" class="images">
+                        <div class="ftl">
+                            <img src="img/mainn2.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>CHOOSE YOUR DREAM</h4>
+                                <p>A R C H I T E C T U R E </p>
+                            </div>
+                        </div>
+                        <div class="ftl">
+                            <img src="img/mainn4.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>CREATIVE SPACES</h4>
+                                <p>INTERIOR DESIGN</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="theaters-images" class="images">
+                        <div class="ftl">
+                            <img src="img/mainn1.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>FANTASTIC INTERIOR</h4>
+                                <p>INTERIOR DESIGN</p>
+                            </div>
+                        </div>
+                        <div class="ftl">
+                            <img src="img/mainn4.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>CREATIVE SPACES</h4>
+                                <p>INTERIOR DESIGN</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="residential-images" class="images">
+                        <div class="ftl">
+                            <img src="img/mainn3.jpg" alt="Image 1">
+                            <div class="ftll">
+                                <h4>LUXURY VILLA</h4>
+                                <p>A R C H I T E C T U R E </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="mn4">
+                <div class="mn4-1">
+                    <div style="text-align: center; padding-top: 100px;">
+                        <p style="color: #B19777;">BEST SKILLS</p>
+                        <h1 style="color: #fff;"><b>Best Skills</b></h1>
+                    </div>
+                    <canvas id="myCanvas" width="300px" height="500px"></canvas>
+                </div>
+            </div>
+
+            <div class="mn5">
+                <div style="text-align: center; padding-bottom: 60px;">
+                    <p style="color: #B19777;"><b>TESTIMONIALS</b></p>
+                    <h1>What People Says?</h1>
+                </div>
+                <div class="mn5-1">
+                    <div class="mn5-4">
+                        <p style="color: #B19777;"><b>Some thoughts from Us</b></p>
+                        <h2 style="padding-bottom: 20px;">Our Employees</h2>
+                        <p style="padding-bottom: 30px;">We feel proud for our expert team members beatae <br> ipsum
+                            dolor
+                            sit amet, consectetur
+                            adipisicing
+                            elit <br /> mauris vitae consequat nibh, vitae interdum mi.</p>
+                        <span>
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </span>
+                        <span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </div>
+
+                    <div class="mn5-3">
+                        <div>
+                            <div class="bck1">
+                                <div class="bck1-1">
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-facebook-f"></i>
+                                    <br />
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-twitter"></i> <br />
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-behance"></i> <br />
+                                    <i style="color: #B19777; cursor: pointer;" class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                            <h3 style="margin-top: 20px;"><b>Hasib sharif</b></h3>
+                            <p>GENERAL MANAGER</p>
+                        </div>
+                    </div>
+
+                    <div class="mn5-2">
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="mn6">
+                <div style="text-align: center; padding: 40px 0 0 0;">
+                    <p style="color: #B19777;">LATEST NEWS</p>
+                    <h1>Our Blogs</h1>
+                </div>
+                <div style="margin-top: -70px;" class="mn6-1">
+                    <div>
+                        <img src="img/mainnnn1.jpg" alt="" />
+                        <div id="m">
+                            <p>ALEX SMITH AUG 06 2019</p>
+                            <h5 style="padding-bottom: 10px;">In Good Taste: Mark Finlay Architects <br /> and Interiors
+                            </h5>
+                            <a href="#">READ MORE</a>
+                        </div>
+                        <img src="img/mainnnn2.jpg" alt="" />
+                        <div id="mm">
+                            <p>ALEX SMITH AUG 06 2019</p>
+                            <h5 style="padding-bottom: 10px;">Five Things You Should Know About <br /> Modern Furniture.
+                            </h5>
+                            <a href="#">READ MORE</a>
+                        </div>
+                        <img src="img/mainnnn3.jpg" alt="" />
+                        <div id="mmm">
+                            <p>ALEX SMITH AUG 06 2019</p>
+                            <h5 style="padding-bottom: 10px;">What it's like to be an interior designer?</h5>
+                            <a href="#">READ MORE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mn7">
+                <div id="nn">
+                    <p style="color: #B19777;">CONTACT US</p>
+                    <h1>Get In Touch</h1>
+                    <form action="">
+                        <input type="text" name="" id="" placeholder="Name" /> <br />
+                        <input type="email" name="" id="" placeholder="Email" /> <br />
+                        <textarea rows="7" cols="44" placeholder="Message"></textarea> <br />
+                        <button><b>SEND MESSAGE</b></button>
+                    </form>
+                </div>
+                <div>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13217.232257334821!2d-118.37991173329637!3d34.08724774130988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bed921f033e3%3A0x50e44c2d0e8a26a7!2sWest%20Hollywood%2C%20Kaliforniya%2C%20Amerika%20Birle%C5%9Fik%20Devletleri!5e0!3m2!1str!2saz!4v1721158215164!5m2!1str!2saz"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </main>
+    </div>
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
